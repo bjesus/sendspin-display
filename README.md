@@ -4,9 +4,17 @@ A sleek, lightweight, fullscreen graphical display for [Sendspin](https://github
 
 It wraps the Sendspin client so it still plays synchronized audio like the terminal client, but presents what is playing on a big screen: album artwork, title, artist, album, a smooth progress bar, connection status, and pairing codes.
 
-![sendspin-display preview](docs/preview.jpg)
+![sendspin-display playing Hoppípolla by Sigur Rós from Music Assistant](docs/preview.jpg)
 
-Portrait displays get a stacked layout automatically:
+Interacting with the display reveals the server and volume pills and the shortcut hints; they fade away again after a few seconds:
+
+![sendspin-display with server and volume pills visible](docs/preview-pills.jpg)
+
+Another real example with a different server-provided palette:
+
+![sendspin-display playing One More Time by Daft Punk](docs/preview-daftpunk.jpg)
+
+Portrait displays get a stacked layout automatically (shown with demo artwork):
 
 <img src="docs/preview-portrait.jpg" alt="Portrait layout preview" width="320" />
 
