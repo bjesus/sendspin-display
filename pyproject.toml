@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=62.3"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "sendspin-display"
+version = "0.1.0"
+description = "A sleek fullscreen QML now-playing display for Sendspin"
+readme = "README.md"
+requires-python = ">=3.12"
+license = { text = "Apache-2.0" }
+dependencies = [
+  "PySide6-Essentials>=6.6",
+  "dbus-next>=0.2.3",
+  "sendspin @ git+https://github.com/Sendspin/sendspin-python-cli@main",
+]
+
+[project.scripts]
+sendspin-display = "sendspin_display.app:main"
+
+[tool.setuptools.packages.find]
+include = ["sendspin_display*"]
+
+[tool.setuptools.package-data]
+sendspin_display = ["qml/*.qml"]
